@@ -54,6 +54,8 @@ store.on("error", (err) => {
   console.log("ERROR in Mongo Session Store", err);
 });
 
+app.set("trust proxy", 1);
+
 const sessionOptions = {
   store,
   secret: process.env.SECRET,
