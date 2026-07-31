@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+        @keyframes zoom {
+          0% { transform: scale(1); }
+          100% { transform: scale(1.05); }
+        }
+        .animate-zoom { animation: zoom 20s infinite alternate ease-in-out; }
+      
