@@ -2,9 +2,10 @@
 
 
 **AI-powered villa & property booking platform** — a full-stack MERN application with natural language search, AI review summarization, and race-condition-safe booking, built to go beyond the typical "Airbnb clone" resume project.
+---
 <img width="2876" height="1548" alt="Screenshot 2026-07-31 162035" src="https://github.com/user-attachments/assets/b167f9b8-67c3-407f-865d-9171bfd93e80" />
 <img width="2876" height="1556" alt="Screenshot 2026-07-31 162830" src="https://github.com/user-attachments/assets/823ec58e-74d3-4efe-86dc-ea023140ed62" />
-
+---
 ### 🔗 [Live Demo](https://wanderlust-pro.vercel.app/)
 
 > **Note:** The backend runs on Render's free tier, which spins down after 15 minutes of inactivity. The first request after idle time may take 30–60 seconds to respond while the server wakes up — subsequent requests are fast.
