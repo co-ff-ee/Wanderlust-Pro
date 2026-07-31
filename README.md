@@ -4,8 +4,8 @@
 **AI-powered villa & property booking platform** — a full-stack MERN application with natural language search, AI review summarization, and race-condition-safe booking, built to go beyond the typical "Airbnb clone" resume project.
 ---
 <img width="2876" height="1548" alt="Screenshot 2026-07-31 162035" src="https://github.com/user-attachments/assets/b167f9b8-67c3-407f-865d-9171bfd93e80" />
-<img width="2876" height="1556" alt="Screenshot 2026-07-31 162830" src="https://github.com/user-attachments/assets/823ec58e-74d3-4efe-86dc-ea023140ed62" />
----
+
+
 ### 🔗 [Live Demo](https://wanderlust-pro.vercel.app/)
 
 > **Note:** The backend runs on Render's free tier, which spins down after 15 minutes of inactivity. The first request after idle time may take 30–60 seconds to respond while the server wakes up — subsequent requests are fast.
@@ -58,6 +58,7 @@
 ---
 ---
 ## Screenshots
+<img width="2876" height="1556" alt="Screenshot 2026-07-31 162830" src="https://github.com/user-attachments/assets/823ec58e-74d3-4efe-86dc-ea023140ed62" />
 <img width="2818" height="1546" alt="Screenshot 2026-07-31 162120" src="https://github.com/user-attachments/assets/7973bf41-ba31-4d7e-993d-4a23787cace5" />
 <img width="2826" height="1536" alt="Screenshot 2026-07-31 162231" src="https://github.com/user-attachments/assets/dc98a848-b273-46ba-ab9a-d90d576cc456" />
 <img width="2866" height="1502" alt="Screenshot 2026-07-31 162718" src="https://github.com/user-attachments/assets/98579408-949e-4447-88b3-985e02bacc64" />
