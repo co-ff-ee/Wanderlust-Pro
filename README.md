@@ -55,10 +55,9 @@ ___
 - **Decoupled search paths**: simple structured filters (category/country/price) query MongoDB directly and never touch the AI, reserving Gemini calls for genuinely ambiguous natural-language queries — keeps common interactions fast and free-tier quota efficient.
 
 ---
----
 ## Screenshots
 <img width="2876" height="1556" alt="Screenshot 2026-07-31 162830" src="https://github.com/user-attachments/assets/823ec58e-74d3-4efe-86dc-ea023140ed62" />
----
+<hr/>
 <img width="2818" height="1546" alt="Screenshot 2026-07-31 162120" src="https://github.com/user-attachments/assets/7973bf41-ba31-4d7e-993d-4a23787cace5" />
 ---
 <img width="2826" height="1536" alt="Screenshot 2026-07-31 162231" src="https://github.com/user-attachments/assets/dc98a848-b273-46ba-ab9a-d90d576cc456" />
