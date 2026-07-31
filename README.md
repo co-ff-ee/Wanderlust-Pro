@@ -1,4 +1,4 @@
-<img width="2876" height="1548" alt="Screenshot 2026-07-31 162035" src="https://github.com/user-attachments/assets/4e2d6e47-2e10-4b6c-98b4-ab117f442622" /># 🏡 Wanderlust Pro
+# 🏡 Wanderlust Pro
 
 
 **AI-powered villa & property booking platform** — a full-stack MERN application with natural language search, AI review summarization, and race-condition-safe booking, built to go beyond the typical "Airbnb clone" resume project.
