@@ -2,7 +2,7 @@
 
 
 **AI-powered villa & property booking platform** — a full-stack MERN application with natural language search, AI review summarization, and race-condition-safe booking, built to go beyond the typical "Airbnb clone" resume project.
----
+
 <img width="2876" height="1548" alt="Screenshot 2026-07-31 162035" src="https://github.com/user-attachments/assets/b167f9b8-67c3-407f-865d-9171bfd93e80" />
 
 
